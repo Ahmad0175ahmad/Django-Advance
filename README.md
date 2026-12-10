@@ -1,2 +1,2 @@
 django learning practice
-tutorials
+tutorials.
